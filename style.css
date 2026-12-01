@@ -1,0 +1,267 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #eaf3fc;
+    font-family: Arial, sans-serif;
+    color: #183653;
+}
+
+
+
+.cabecalho {
+    background-color: #16115E;
+    color: white;
+    text-align: center;
+    padding: 35px;
+}
+
+.cabecalho h1 {
+    font-size: 35px;
+    margin-bottom: 10px;
+}
+
+.cabecalho p {
+    margin: 8px;
+    color: #b9d9f5;
+}
+
+
+
+.introducao {
+    text-align: center;
+    padding: 40px;
+    margin: 20px;
+}
+
+.introducao h2 {
+    color: #164c7e;
+    margin-bottom: 20px;
+}
+
+.introducao p {
+    margin: 12px;
+    line-height: 1.6;
+}
+
+
+
+.objeto {
+    background-color: white;
+    margin: 30px auto;
+    padding: 30px;
+    width: 85%;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #c4d9ed;
+}
+
+.objeto h1 {
+    color: #0d365d;
+    margin: 15px;
+}
+
+.objeto h2 {
+    color: #5689b8;
+}
+
+.objeto h3 {
+    margin: 20px;
+}
+
+.objeto p {
+    line-height: 1.6;
+    margin: 12px;
+}
+
+.imagem {
+    background-color: #cbddef;
+    width: 55%;
+    min-height: auto;
+    margin: 15px auto;
+    border-radius: 10px;
+    padding: 5px;
+}
+
+.imagem img {
+    display: block;
+    width: 100%;
+    max-height: 350px;
+    object-fit: contain;
+}
+
+.legenda {
+    color: #71879b;
+    font-size: 13px;
+}
+
+
+
+.teorias {
+    text-align: center;
+    padding: 30px;
+}
+
+.teorias h2 {
+    color: #164c7e;
+    margin-bottom: 25px;
+}
+
+.teoria {
+    background-color: white;
+    width: 85%;
+    margin: 20px auto;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #c4d9ed;
+}
+
+.teoria h3 {
+    color: #27679e;
+    margin-bottom: 15px;
+}
+
+.teoria p {
+    line-height: 1.6;
+    margin-top: 15px;
+}
+
+.imagem-teoria {
+    background-color: #cbddef;
+    width: 40%;
+    min-height: auto;
+    margin: 10px auto;
+    padding: 5px;
+    border-radius: 8px;
+}
+
+.imagem-teoria img {
+    display: block;
+    width: 100%;
+    max-height: 200px;
+    object-fit: contain;
+}
+
+
+/* ESPECULAÇÕES */
+
+.especulacoes {
+    text-align: center;
+    padding: 30px;
+}
+
+.especulacoes h2 {
+    color: #164c7e;
+    margin-bottom: 15px;
+}
+
+.subtitulo {
+    margin-bottom: 25px;
+    color: #526d87;
+}
+
+.especulacao {
+    background-color: white;
+    width: 85%;
+    margin: 20px auto;
+    padding: 20px;
+    border-radius: 10px;
+    border: 1px solid #c4d9ed;
+}
+
+.especulacao h3 {
+    color: #27679e;
+    margin-bottom: 15px;
+}
+
+
+/* COMENTÁRIOS */
+
+.comentarios {
+    text-align: center;
+    padding: 30px;
+}
+
+.comentarios h2 {
+    color: #164c7e;
+    margin-bottom: 15px;
+}
+
+.comentarios {
+    text-align: center;
+    padding: 30px;
+}
+
+.comentarios h2,
+.comentarios > p {
+    width: 100%;
+}
+
+.comentarios {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+
+.comentario {
+    background-color: #cbddef;
+    width: 28%;
+    margin: 0;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: left;
+}
+
+.comentario p {
+    line-height: 1.6;
+    font-style: italic;
+    color: #183653;
+}
+
+.comentario h4 {
+    margin-top: 15px;
+    color: #27679e;
+    text-align: right;
+}
+
+
+
+
+.curiosidade {
+    background-color: #cfe4f7;
+    margin: 30px auto;
+    padding: 35px;
+    width: 85%;
+    text-align: center;
+    border-radius: 10px;
+}
+
+.curiosidade h2 {
+    margin-bottom: 20px;
+    color: #164c7e;
+}
+
+.curiosidade p {
+    font-style: italic;
+    line-height: 1.7;
+}
+
+
+
+.rodape {
+    background-color: #16115E;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+.rodape p {
+    margin: 8px;
+    font-size: 13px;
+}
